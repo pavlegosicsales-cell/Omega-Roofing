@@ -1,0 +1,17 @@
+# Sirovi izvorni materijal — ostaje lokalno, sajt ga ne koristi.
+# Web-ready verzije su u images/ root (hero.jpg, clip-1.mp4, logo.png, ...).
+images/from-social/
+images/from-site/
+images/stock/
+images/logo/
+images/reference/
+
+# Radni fajlovi iz intake faze
+scrape/
+design-reference/
+
+# OS / editor
+desktop.ini
+Thumbs.db
+.DS_Store
+.claude/
